@@ -1,0 +1,7 @@
+data/uniprot_sprot.fasta
+data/proteins.txt
+outputs/checkpoints/best.pth
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
